@@ -1,0 +1,6 @@
+{
+  "name": "Online Book Store",
+  "description": "A clean, minimalist online book store for India with Physical, PDF, and Combo editions, category-wise curated books, UPI & Cash on Delivery payments, mandatory OTP verification, and an admin stock management panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

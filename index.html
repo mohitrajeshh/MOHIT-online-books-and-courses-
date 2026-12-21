@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Book Store — Curated Books, Video Courses &amp; Services</title>
+    <meta
+      name="description"
+      content="A clean, minimalist online book store for India offering Physical, PDF, and Combo books, Udemy-style video courses, and online services with UPI, COD, and OTP verification."
+    />
+    <meta property="og:title" content="Online Book Store — Curated Books, Video Courses &amp; Services" />
+    <meta
+      property="og:description"
+      content="Discover curated books across self-help, business, Indian classics, and technology alongside video courses and 1-on-1 services across India."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <!-- Strictly 3-Zone Top Bar Header -->
+      <header class="site-header">
+        <div class="container header-inner">
+          <!-- Zone 1: Single-element Brand Wordmark -->
+          <button type="button" class="brand-wordmark" data-action="go-home">
+            Online Book Store
+          </button>
+
+          <!-- Zone 2: 5 concise single-line nav links -->
+          <nav class="primary-nav" aria-label="Primary">
+            <button type="button" class="nav-link" data-jump="categories">Books</button>
+            <button type="button" class="nav-link" data-jump="courses">Courses</button>
+            <button type="button" class="nav-link" data-jump="services">Services</button>
+            <button type="button" class="nav-link" data-action="open-orders">My Orders</button>
+            <button type="button" class="nav-link" id="nav-admin-btn" data-action="open-admin">Admin</button>
+          </nav>
+
+          <!-- Zone 3: 1 primary action + mobile menu trigger -->
+          <div class="header-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="bag-toggle-btn" data-action="open-bag">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                <path d="M3 6h18" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+              <span class="tabular-nums" id="header-bag-label">Bag (0)</span>
+            </button>
+            <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+              <svg id="mobile-menu-icon-open" class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+              </svg>
+              <svg id="mobile-menu-icon-close" class="icon-md hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <nav class="mobile-nav hidden" id="mobile-nav" aria-label="Mobile">
+          <button type="button" class="mobile-nav-link" data-jump="categories">Books</button>
+          <button type="button" class="mobile-nav-link" data-jump="courses">Video Courses</button>
+          <button type="button" class="mobile-nav-link" data-jump="services">Online Services</button>
+          <button type="button" class="mobile-nav-link" data-action="open-orders">My Orders</button>
+          <button type="button" class="mobile-nav-link" data-jump="contact">Contact</button>
+          <button type="button" class="mobile-nav-link" data-action="open-admin">Admin</button>
+        </nav>
+      </header>
+
+      <!-- MAIN STOREFRONT VIEW -->
+      <main id="storefront-view">
+        <!-- Section 1: Editorial Split Hero -->
+        <section class="hero-section">
+          <div class="container hero-container">
+            <div class="hero-grid">
+              <div class="hero-copy">
+                <p class="eyebrow">Books · Video Courses · Online Services · India</p>
+                <h1 class="hero-title">Learn deeper through books &amp; guided courses.</h1>
+                <p class="hero-subtitle">
+                  Order original <strong>Physical &amp; PDF books</strong>, self-paced
+                  <strong>video courses</strong>, and <strong>1-on-1 online services</strong> with
+                  UPI, Cash on Delivery, and mandatory OTP checkout.
+                </p>
+                <div class="hero-cta-row">
+                  <button type="button" class="btn btn-primary btn-lg" data-jump="categories">
+                    <span>Browse Books</span>
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                  <button type="button" class="text-cta" data-jump="courses">
+                    Explore Video Courses
+                  </button>
+                </div>
+              </div>
+
+              <div class="hero-media">
+                <img
+                  src="./assets/images/hero-bookstore.jpg"
+                  alt="Minimalist travertine display table with curated hardcover books in morning light"
+                  class="hero-img"
+                />
+              </div>
+            </div>
+
+            <!-- 4-Column Store Trust Strip -->
+            <div class="trust-strip">
+              <div class="trust-item">
+                <p class="trust-title">Physical &amp; PDF Editions</p>
+                <p class="trust-desc">Separate pricing plus discounted combo packs</p>
+              </div>
+              <div class="trust-item">
+                <p class="trust-title">Video Courses &amp; Services</p>
+                <p class="trust-desc">Recorded Hindi/English classes &amp; 1-on-1 calls</p>
+              </div>
+              <div class="trust-item">
+                <p class="trust-title">UPI &amp; Cash on Delivery</p>
+                <p class="trust-desc">GPay, PhonePe, Paytm &amp; mandatory OTP check</p>
+              </div>
+              <div class="trust-item">
+                <p class="trust-title">Free Delivery Over ₹599</p>
+                <p class="trust-desc">Flat ₹49 under threshold · ₹0 for digital</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 2: Category-Wise Curated Books -->
+        <section id="categories" class="section">
+          <div class="container">
+            <div class="section-header-split">
+              <div>
+                <h2 class="section-title">Browse Books by Category</h2>
+                <p class="section-subtitle">
+                  Original covers with clear summaries explaining who each book is for, priced in
+                  INR for Physical, PDF, and Combo editions.
+                </p>
+              </div>
+              <div class="search-field">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input
+                  type="search"
+                  id="book-search-input"
+                  class="input search-input"
+                  placeholder="Search title, author, or reader goal"
+                  aria-label="Search books"
+                />
+              </div>
+            </div>
+
+            <div class="filter-bar" id="book-category-tabs" role="tablist" aria-label="Book categories"></div>
+            <div id="books-catalog-container" class="catalog-sections"></div>
+          </div>
+        </section>
+
+        <!-- Section 3: Dedicated Udemy-Style Video Courses -->
+        <section id="courses" class="section section-muted">
+          <div class="container">
+            <div class="section-header-split border-strong">
+              <div>
+                <p class="eyebrow">Self-Paced Learning Library</p>
+                <h2 class="section-title">Video Courses</h2>
+                <p class="section-subtitle">
+                  Structured recorded courses with free lesson previews, full syllabus breakdowns,
+                  and lifetime access in Hindi &amp; English — enroll directly with UPI and OTP
+                  verification.
+                </p>
+              </div>
+              <span class="meta-count tabular-nums" id="courses-count-label"></span>
+            </div>
+
+            <div class="filter-bar" id="course-category-tabs" role="tablist" aria-label="Course categories"></div>
+            <div id="courses-grid" class="courses-grid"></div>
+          </div>
+        </section>
+
+        <!-- Section 4: Online Services -->
+        <section id="services" class="section">
+          <div class="container">
+            <div class="section-header-split">
+              <div>
+                <p class="eyebrow">1-on-1 Guidance &amp; Digital Setup</p>
+                <h2 class="section-title">Online Services</h2>
+                <p class="section-subtitle">
+                  Personal career reviews, custom reading roadmaps, and website setup services —
+                  transparent flat pricing confirmed via OTP and UPI.
+                </p>
+              </div>
+            </div>
+
+            <div id="services-grid" class="services-grid"></div>
+          </div>
+        </section>
+
+        <!-- Section 5: Three Formats Showcase -->
+        <section id="formats" class="section section-muted section-bordered">
+          <div class="container">
+            <div class="section-header-simple">
+              <h2 class="section-title">Three ways to own every book</h2>
+            </div>
+
+            <div class="formats-grid">
+              <article class="format-card">
+                <div class="format-media">
+                  <img
+                    src="./assets/images/format-physical.jpg"
+                    alt="Printed hardcover books with brass bookmark"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="format-body">
+                  <h3 class="format-title">01. Physical Edition</h3>
+                  <p class="format-desc">
+                    Original paperback and hardcover copies dispatched across India within 24 hours.
+                    Eligible for UPI and Cash on Delivery (COD).
+                  </p>
+                </div>
+              </article>
+
+              <article class="format-card">
+                <div class="format-media">
+                  <img
+                    src="./assets/images/format-digital.jpg"
+                    alt="Printed paperback book beside a minimalist digital e-reader"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="format-body">
+                  <h3 class="format-title">02. PDF Format</h3>
+                  <p class="format-desc">
+                    Affordable digital reading copy for phones, tablets, and laptops. Zero shipping
+                    fee — confirm instantaneously via UPI and OTP.
+                  </p>
+                </div>
+              </article>
+
+              <article class="format-card">
+                <div class="format-media">
+                  <img
+                    src="./assets/images/format-india.jpg"
+                    alt="Classic literature books beside ceramic tea cup and reading glasses"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="format-body">
+                  <h3 class="format-title">03. Physical + PDF Combo</h3>
+                  <p class="format-desc">
+                    Keep the printed copy at your desk and revise highlights anywhere on the move
+                    with built-in bundle savings.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 6: Contact & Social -->
+        <section id="contact" class="section">
+          <div class="container contact-grid">
+            <div class="contact-left">
+              <h2 class="section-title">Need help picking a book, course, or service?</h2>
+              <p class="section-subtitle">
+                Reach out directly for bulk college orders, course guidance, or support with your
+                UPI/COD order across India.
+              </p>
+              <div class="contact-actions">
+                <a href="mailto:mohitrajeshh@gmail.com" class="btn btn-primary btn-sm">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                  <span>mohitrajeshh@gmail.com</span>
+                </a>
+                <button type="button" class="btn btn-outline btn-sm" id="copy-email-btn">
+                  Copy Email
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-right">
+              <h3 class="social-heading">Follow Online Book Store</h3>
+              <div class="social-grid">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-card">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-card">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+                    <path d="m10 15 5-3-5-3v6Z" />
+                  </svg>
+                  <span>YouTube</span>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-card">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect width="4" height="12" x="2" y="9" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="social-card">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- ADMIN PANEL VIEW -->
+      <main id="admin-view" class="hidden"></main>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <div class="footer-brand">
+            <span class="footer-wordmark">Online Book Store</span>
+            <span class="sep">·</span>
+            <span>India</span>
+            <span class="sep">·</span>
+            <a href="mailto:mohitrajeshh@gmail.com" class="footer-link">mohitrajeshh@gmail.com</a>
+          </div>
+          <div class="footer-links">
+            <button type="button" class="footer-link-btn" data-jump="categories">Books</button>
+            <button type="button" class="footer-link-btn" data-jump="courses">Courses</button>
+            <button type="button" class="footer-link-btn" data-jump="services">Services</button>
+            <button type="button" class="footer-link-btn" data-action="open-admin">Admin</button>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Modal Root & Drawer Root -->
+    <div id="modal-root"></div>
+    <div id="drawer-root"></div>
+    <div id="toast-root" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
